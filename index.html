@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary Jii ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,"Times New Roman",serif;background:linear-gradient(135deg,#fff4f7,#f8f0ff,#fffaf0);color:#5c4650;min-height:100vh;overflow-x:hidden}
+.page{display:none;min-height:100vh;padding:32px 20px;align-items:center;justify-content:center;text-align:center;position:relative}
+.page.active{display:flex;animation:fade .7s ease}
+.card{width:min(720px,100%);padding:42px 25px;border-radius:30px;background:rgba(255,255,255,.68);box-shadow:0 18px 60px rgba(105,75,95,.13);backdrop-filter:blur(10px)}
+h1{font-size:clamp(2.3rem,9vw,4.6rem);color:#a75b79;margin-bottom:16px}
+h2{font-size:clamp(1.8rem,7vw,3rem);color:#a75b79;margin-bottom:18px}
+p{font-size:1.08rem;line-height:1.8}
+.subtitle{font-style:italic;margin-bottom:30px}
+button{border:0;border-radius:999px;padding:14px 24px;margin:8px;background:#fff;color:#9b5b77;font-size:1rem;cursor:pointer;box-shadow:0 7px 20px rgba(100,60,80,.12);transition:.2s}
+button:hover{transform:translateY(-3px)}
+button:disabled{opacity:.75;cursor:default}
+.primary{background:#b86b89;color:white}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.heart{position:absolute;bottom:-30px;font-size:20px;animation:float 6s linear forwards;opacity:.7}
+.memory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:25px 0}
+.photo{height:230px;border-radius:22px;border:2px dashed #d9a9bb;display:flex;align-items:center;justify-content:center;background:rgba(255,240,246,.7);font-size:1rem;color:#a16a80}
+.caption{margin-top:8px;font-size:.92rem;font-style:italic}
+.question{font-size:1.25rem;line-height:1.5;margin:18px auto 12px}
+.options{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.feedback{min-height:30px;margin:12px;color:#a75b79;font-weight:bold}
+.progress{font-size:.9rem;margin-bottom:10px;opacity:.7}
+.letter{font-size:1.15rem;line-height:2;text-align:left;max-width:600px;margin:20px auto}
+.reveal{opacity:0;animation:reveal 1s forwards}
+.reveal:nth-child(2){animation-delay:.8s}.reveal:nth-child(3){animation-delay:1.6s}.reveal:nth-child(4){animation-delay:2.4s}
+.big{font-size:2.2rem;color:#a75b79;margin:25px 0}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@keyframes float{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@keyframes reveal{to{opacity:1}}
+@media(max-width:500px){.card{padding:34px 17px}.photo{height:190px}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+
+<section class="page active" id="welcome">
+<div class="card">
+<div style="font-size:3rem">🌷</div>
+<h1>Happy Anniversary Jii ❤️</h1>
+<p class="subtitle">I made a little something for you...</p>
+<button class="primary" onclick="showPage('memories')">Start the journey ✨</button>
+</div>
+</section>
+
+<section class="page" id="memories">
+<div class="card">
+<h2>Our Little Memories 📸</h2>
+<p>Some moments are small, but somehow they stay with us for a long, long time. ❤️</p>
+<div class="memory-grid">
+<div><div class="photo">📷<br>Photo 1</div><div class="caption">A memory worth keeping ✨</div></div>
+<div><div class="photo">📷<br>Photo 2</div><div class="caption">One of my favorites 💗</div></div>
+<div><div class="photo">📷<br>Photo 3</div><div class="caption">A little piece of our story 🌷</div></div>
+</div>
+<button class="primary" onclick="showPage('quiz')">Do you remember? 🥹</button>
+</div>
+</section>
+
+<section class="page" id="quiz">
+<div class="card">
+<div class="progress" id="progress"></div>
+<h2>Do You Remember? 🧠💗</h2>
+<div class="question" id="question"></div>
+<div class="options" id="options"></div>
+<div class="feedback" id="feedback"></div>
+<button id="next" class="primary" style="display:none" onclick="nextQuestion()">Next ✨</button>
+</div>
+</section>
+
+<section class="page" id="together">
+<div class="card">
+<h2>A Little About Us 💗</h2>
+<div class="letter">
+<p class="reveal">It was never about one perfect moment.</p>
+<p class="reveal">It is about the little conversations, the laughs, the comfort, the memories, and all those ordinary moments that somehow became special. 🫂</p>
+<p class="reveal">Somehow, along the way, our togetherness became one of those beautiful parts of life that I want to hold close. ✨</p>
+<p class="reveal">And that's what makes our story so special to me. ❤️</p>
+</div>
+<button class="primary" onclick="showPage('surprise')">There's one more thing… 💌</button>
+</div>
+</section>
+
+<section class="page" id="surprise">
+<div class="card">
+<div style="font-size:3.5rem">💌</div>
+<h2>Your Surprise</h2>
+<p class="big">You are a beautiful part of my memories, my happiness, and my story. ♾️</p>
+<p>Thank you for every little moment, every laugh, every conversation, and every memory we've made together.</p>
+<p style="margin-top:22px">Here's to more moments, more memories, and more reasons to smile. 🌷</p>
+<p style="margin-top:25px;font-size:1.4rem;color:#a75b79"><b>Happy Anniversary, Muthaleef ❤️</b></p>
+<p style="margin-top:12px">With all the warmth that words can hold ✨</p>
+</div>
+</section>
+
+<script>
+const questions=[
+{q:"Mana first meet eppudu?",opts:["June 14th","July 4th ❤️","July 14th","August 4th"],a:1},
+{q:"Mana first meet ela jarigindi?",opts:["Properly planned","Unplanned ✨","Friends plan chesaru","Last-minute decision"],a:1},
+{q:"Mana memories lo most important thing enti?",opts:["The place","The photos","The conversations","The feeling we shared 🥹"],a:3},
+{q:"Manam kalisi spend chesina time ela anipinchindi?",opts:["Just a normal day","A nice day","Few hours, lifetime memories ❤️","Too short 😂"],a:2},
+{q:"Mana story ni one word lo describe cheyyali ante?",opts:["Beautiful 🌷","Unexpected ✨","Memorable 📸","Unforgettable ♾️❤️"],a:3},
+{q:"Last one… Ready for your surprise?",opts:["Yes!! 😭❤️","Definitely 👀","Show me already 😂","All of the above 💗"],a:3}
+];
+let current=0;
+function showPage(id){
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+document.getElementById(id).classList.add("active");
+window.scrollTo({top:0,behavior:"smooth"});
+if(id==="quiz")loadQuestion();
+if(id==="surprise")burst(12);
+}
+function loadQuestion(){
+const x=questions[current];
+document.getElementById("progress").textContent=`Question ${current+1} of ${questions.length}`;
+document.getElementById("question").textContent=x.q;
+const box=document.getElementById("options");box.innerHTML="";
+document.getElementById("feedback").textContent="";
+document.getElementById("next").style.display="none";
+x.opts.forEach((o,i)=>{
+const b=document.createElement("button");b.textContent=o;
+b.onclick=()=>answer(i);box.appendChild(b);
+});
+}
+function answer(i){
+const x=questions[current],f=document.getElementById("feedback");
+if(i===x.a){
+f.textContent=current===questions.length-1?"You remembered enough… 💗":"Correct! ✨";
+document.querySelectorAll("#options button").forEach(b=>b.disabled=true);
+document.getElementById("next").style.display="inline-block";burst(7);
+}else f.textContent="Hmm… try again 😭💗";
+}
+function nextQuestion(){
+if(current<questions.length-1){current++;loadQuestion()}
+else showPage("together");
+}
+function burst(n=3){
+for(let i=0;i<n;i++){
+const h=document.createElement("span");h.className="heart";
+h.textContent=["❤️","💗","💕","✨"][Math.floor(Math.random()*4)];
+h.style.left=Math.random()*100+"%";
+h.style.animationDuration=(4+Math.random()*3)+"s";
+document.getElementById("hearts").appendChild(h);
+setTimeout(()=>h.remove(),7000);
+}}
+setInterval(()=>burst(1),2200);
+</script>
+</body>
+</html>
